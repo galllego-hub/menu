@@ -1,0 +1,108 @@
+
+/* DISEÑO GENERAL */
+
+body {
+    background-color: #202020;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TITULO PRINCIPAL */
+
+h1 {
+    color: #ff8c00;
+    font-size: 35px;
+}
+
+/* SUBTITULOS */
+
+h2 {
+    color: #ff8c00;
+    border-bottom: 2px solid #ff8c00;
+    padding-bottom: 10px;
+}
+
+/* NOMBRES DE COMIDAS */
+
+h3 {
+    color: white;
+    font-size: 22px;
+}
+
+/* DESCRIPCIONES */
+
+p {
+    color: #cccccc;
+}
+
+/* IMAGENES */
+
+img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* CONTENEDOR DE TARJETAS */
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    background-color: #252525;
+    width: 260px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #ff8c00;
+}
+
+/* IMAGEN DE LAS TARJETAS */
+
+.tarjeta img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* PRECIO */
+
+.precio {
+    color: #ff8c00;
+}
+
+/* BOTONES */
+
+button {
+    background-color: #ff8c00;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffc266;
+}
+
